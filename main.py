@@ -24,7 +24,7 @@ if query:
     col1, col2 = st.columns([2, 1])
 
     with col1:
-        st.subheader("💡 Answer")
+        st.subheader(" Answer")
         st.write(result["answer"])
 
     with col2:
