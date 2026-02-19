@@ -2,7 +2,6 @@
 
 A professional, domain-specific HR Policy Chatbot built using **Retrieval-Augmented Generation (RAG)**. This chatbot answers employee queries based on private company PDF policies with source citations and confidence scores.
 
-![Chatbot Output](results/result.png)
 
 ## Features
 - **Local AI**: Runs entirely on your local machine using **Ollama** (No API keys needed!).
@@ -46,7 +45,7 @@ A professional, domain-specific HR Policy Chatbot built using **Retrieval-Augmen
    streamlit run main.py
    ```
 
-## 💡 Important Project Details
+## Important Project Details
 - **Hybrid Search**: Combines ChromaDB vector search with BM25 keyword matching.
 - **Memory Efficiency**: Explicitly tuned for hardware with < 4GB RAM.
 - **Reranker**: Uses `ms-marco-MiniLM` to significantly reduce "AI hallucinations".
